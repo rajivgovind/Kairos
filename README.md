@@ -2,7 +2,7 @@
 
 **Autonomous Android Security Analysis Agent**
 
-Kairos is a 4-phase autonomous Android APK penetration testing system that combines deterministic static analysis with LLM-driven vulnerability reasoning. It extracts, indexes, analyzes, and correlates security findings across an entire Android application — producing structured vulnerability reports with attack chains, exploitability scoring, and actionable remediation guidance.
+Kairos is a 4-phase autonomous Android APK penetration testing system that combines deterministic static analysis with LLM-driven vulnerability reasoning. It extracts, indexes, analyzes, and correlates security findings across an entire Android application, producing structured vulnerability reports with attack chains, exploitability scoring, and actionable remediation guidance.
 
 ## Architecture
 
